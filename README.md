@@ -1,10 +1,13 @@
 ﻿# Hi, I'm Achintya Singh
 
-Developer & student from India working with **TypeScript, JavaScript, React, Node.js, and Python (GenAI)**.
+Full-stack developer & student from India focused on building web applications and practical GenAI projects.
 
-Currently contributing to open source while preparing for **GSoC 2027**:
-- Focusing on [Joplin](https://github.com/laurent22/joplin) and [Accord Project](https://github.com/accordproject/template-playground)
-- Areas: bug fixes with unit tests, TypeScript & React/Ant Design UI, and practical GenAI features
+### Tech Stack & Skills
+- **Languages:** JavaScript, TypeScript, Python, Java, C, HTML, CSS
+- **Frontend:** React, Tailwind CSS
+- **Backend & Database:** Node.js, Express.js, MongoDB
+- **AI / GenAI:** Generative AI, Google ADK
+- **Tools:** Git, GitHub, VS Code
 
 ### Featured Projects
 - **[AI_CODE_EDITOR](https://github.com/Aryaswapnil07/AI_CODE_EDITOR)** — TypeScript
